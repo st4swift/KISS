@@ -1,9 +1,8 @@
 # KISS
 
-## [C Project](./Cproject/README.md)
+### [C Project](./Cproject/README.md)
 
----
-## [Cryptography](./cryptography/README.md)
+### [Cryptography](./cryptography/README.md)
 
 
 
